@@ -26,6 +26,10 @@ This project bridges UI/UX design and front-end prototyping using an AI-assisted
 
 ---
 
+## Kova — Guided Smartphone E-Commerce Prototype
+<img width="3033" height="852" alt="Kova" src="https://github.com/user-attachments/assets/07924ae7-25d0-4cb9-bf16-92511adb8e4a" />
+
+
 ## Project Structure
 
 ```text
