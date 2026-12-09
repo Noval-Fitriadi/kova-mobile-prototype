@@ -3,6 +3,7 @@ import { ArrowRight, CalendarClock, ChevronRight, Search, Sparkles } from 'lucid
 import PhoneHardwareRender from './PhoneHardwareRender';
 import PriceDisplay from './PriceDisplay';
 import BottomNav from './BottomNav';
+import StatusBar from './StatusBar';
 
 export default function HomeScreen({
   products,
@@ -15,8 +16,9 @@ export default function HomeScreen({
 
   return (
     <div className="flex flex-col min-h-screen bg-white text-[#18181B]">
+      <StatusBar />
       {/* Top Header */}
-      <header className="px-5 pt-6 pb-4 flex items-center justify-between">
+      <header className="px-5 pt-2 pb-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-full bg-[#18181B] text-white flex items-center justify-center text-sm font-semibold shadow-sm">
             AL

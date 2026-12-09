@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowLeft, CheckCircle2, RotateCcw, Sparkles } from 'lucide-react';
 import PhoneHardwareRender from './PhoneHardwareRender';
 import PriceDisplay from './PriceDisplay';
+import StatusBar from './StatusBar';
 
 export default function RecommendationScreen({
   recommendations,
@@ -11,8 +12,9 @@ export default function RecommendationScreen({
 }) {
   return (
     <div className="flex flex-col min-h-screen bg-white text-[#18181B]">
+      <StatusBar />
       {/* Header */}
-      <header className="px-5 pt-5 pb-3 flex items-center justify-between">
+      <header className="px-5 pt-2 pb-3 flex items-center justify-between">
         <button
           type="button"
           onClick={onBack}

@@ -13,6 +13,7 @@ import {
 import { semarangDeliverySlots } from '../data/mockData';
 import BottomNav from './BottomNav';
 import PriceDisplay from './PriceDisplay';
+import StatusBar from './StatusBar';
 
 const migrationSteps = [
   {
@@ -43,7 +44,8 @@ export default function TrackingScreen({
   if (!order) {
     return (
       <div className="flex flex-col min-h-screen bg-white text-[#18181B]">
-        <header className="px-5 pt-6 pb-4 flex items-center gap-3">
+        <StatusBar />
+        <header className="px-5 pt-2 pb-4 flex items-center gap-3">
           <button
             type="button"
             onClick={onBackHome}
@@ -78,8 +80,9 @@ export default function TrackingScreen({
 
   return (
     <div className="flex flex-col min-h-screen bg-white text-[#18181B] relative">
+      <StatusBar />
       {/* Header */}
-      <header className="px-5 pt-5 pb-3 flex items-center justify-between">
+      <header className="px-5 pt-2 pb-3 flex items-center justify-between">
         <button
           type="button"
           onClick={onBackHome}

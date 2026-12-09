@@ -13,6 +13,7 @@ import {
 import { formatIDR } from '../data/mockData';
 import PhoneHardwareRender from './PhoneHardwareRender';
 import PriceDisplay from './PriceDisplay';
+import StatusBar from './StatusBar';
 
 const benefitIcons = [Smartphone, Zap, Sun, ShieldCheck];
 
@@ -34,8 +35,9 @@ export default function DetailScreen({
 
   return (
     <div className="flex flex-col min-h-screen bg-white text-[#18181B]">
+      <StatusBar />
       {/* Top Bar */}
-      <header className="px-5 pt-5 pb-3 flex items-center justify-between">
+      <header className="px-5 pt-2 pb-3 flex items-center justify-between">
         <button
           type="button"
           onClick={onBack}

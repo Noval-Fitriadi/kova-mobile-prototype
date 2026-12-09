@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
 import { finderSteps } from '../data/mockData';
+import StatusBar from './StatusBar';
 
 export default function FinderScreen({ answers, onUpdateAnswer, onBack, onComplete }) {
   const [stepIndex, setStepIndex] = useState(0);
@@ -28,8 +29,9 @@ export default function FinderScreen({ answers, onUpdateAnswer, onBack, onComple
 
   return (
     <div className="flex flex-col min-h-screen bg-white text-[#18181B]">
+      <StatusBar />
       {/* Top Bar */}
-      <header className="px-5 pt-5 pb-3 flex items-center justify-between">
+      <header className="px-5 pt-2 pb-3 flex items-center justify-between">
         <button
           type="button"
           onClick={handlePrev}
